@@ -1,0 +1,15 @@
+{
+  "name": "ai-ia-skills-lab",
+  "owner": {
+    "name": "Amr Allihyani",
+    "url": "https://github.com/AmrAllihyani/AI-IA-SKILLS-LAB"
+  },
+  "description": "مختبر مهارات الذكاء الاصطناعي للمراجعة الداخلية",
+  "plugins": [
+    {
+      "name": "internal-audit-meeting-analysis",
+      "source": "./plugins/internal-audit-meeting-analysis",
+      "description": "مساعد تحليل اجتماعات المراجعة الداخلية — المهارة AIIA-001، الإصدار 1.2. فهم النشاط وتحليل المخاطر والضوابط والفجوات والاستيضاحات."
+    }
+  ]
+}
