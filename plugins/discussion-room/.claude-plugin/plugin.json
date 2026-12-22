@@ -1,0 +1,11 @@
+{
+  "name": "discussion-room",
+  "description": "غرفة المناقشة AIIA-002 — تدريب افتراضي على مناقشة تقارير المراجعة الداخلية وفحص الأدلة والحكم المهني. نسخة عامة للتجربة المجانية.",
+  "version": "0.3.2-rc11",
+  "author": {
+    "name": "Amr Allihyani"
+  },
+  "homepage": "https://github.com/AmrAllihyani/AI-IA-SKILLS-LAB",
+  "repository": "https://github.com/AmrAllihyani/AI-IA-SKILLS-LAB"
+}
+
