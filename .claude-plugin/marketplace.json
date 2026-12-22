@@ -10,6 +10,11 @@
       "name": "internal-audit-meeting-analysis",
       "source": "./plugins/internal-audit-meeting-analysis",
       "description": "مساعد تحليل اجتماعات المراجعة الداخلية — المهارة AIIA-001، الإصدار 1.2. فهم النشاط وتحليل المخاطر والضوابط والفجوات والاستيضاحات."
+        },
+    {
+      "name": "discussion-room",
+      "source": "./plugins/discussion-room",
+      "description": "AIIA-002 - غرفة المناقشة: تدريب افتراضي على مناقشة تقارير المراجعة الداخلية وفحص الأدلة والحكم المهني. نسخة عامة للتجربة المجانية RC11."
     }
   ]
 }
